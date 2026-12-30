@@ -1,0 +1,220 @@
+body {
+  font-family: "Montserrat";
+  margin: 0;
+  padding: 0;
+  background-color: #fafffa;
+  background-attachment: fixed;
+  overflow: auto;
+  color: white;
+}
+
+.info {
+  margin: 0;
+  font-size: 10px;
+}
+
+.MUDAM {
+  background: linear-gradient(to right, #00dbde, #fc00ff);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  color: transparent;
+  text-shadow: none;
+  font-size: 110px;
+}
+.information {
+  box-sizing: border-box;
+  background-color: #000;
+  display: flex;
+  height: 80px;
+  box-shadow: 8px 0cap 8px rgba(147, 0, 192, 0.8);
+}
+.info-text {
+  margin: auto;
+  font-weight: lighter;
+}
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+.navbar {
+  width: 100%;
+  padding: 5px 20px;
+  background-color: #121212;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-sizing: border-box;
+  position: sticky;
+
+  z-index: 1000;
+}
+
+.menu a {
+  margin: 0 15px;
+  color: #fff;
+  transition: color 0.2s;
+}
+
+.menu a:hover {
+  color: #9807ac;
+}
+
+.auth-buttons button:hover {
+  transform: scale(1.05);
+  background-color: #838383;
+}
+
+.conteudo {
+  padding: 20px;
+  text-align: center;
+}
+
+.container {
+  display: flex;
+  gap: 20px;
+}
+
+.welcome-banner {
+  background: #121212;
+  text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.7);
+  height: 500px;
+  margin: auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 30px 20px 30px;
+  box-sizing: border-box;
+  color: #fff;
+  font-family: "Montserrat";
+  gap: 10px;
+}
+
+.content-left {
+  max-width: 50%;
+}
+
+.content-left h1 .highlight {
+  color: #28a745; /* verde */
+  position: relative;
+  animation: glow 2.5s infinite alternate;
+}
+
+.content-left p {
+  font-size: 1.1rem;
+  margin-bottom: 20px;
+  line-height: 25px;
+}
+
+.img-container {
+  width: 450px;
+  display: flex;
+  height: 350px;
+  justify-content: flex-end;
+}
+
+.banner-img {
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+  user-select: none;
+}
+
+.game-container {
+  display: flex;
+  gap: 50px;
+  justify-content: center;
+  align-items: center;
+}
+
+.game-card {
+  height: 400px;
+  border: 2px solid white;
+  border-radius: 5px;
+  width: 400px;
+  transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+.game-card:hover,
+.game-card:focus {
+  transform: scale(1.6);
+  outline: none;
+  color: white;
+  box-shadow: 0 4px 15px rgba(255, 255, 255, 0.3);
+  background-color: #2a2a2a;
+}
+
+.game-button {
+  border: none;
+  background: none;
+  padding: 0;
+  user-select: none;
+}
+
+.game-img {
+  width: 400px;
+  height: 400px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: auto;
+  user-select: none;
+}
+
+.section,
+.jogos {
+  text-align: left;
+  margin-left: 30px;
+}
+.jogos {
+  text-align: left;
+  margin-left: 30px;
+}
+.section h2 {
+  color: #fafafa;
+  text-align: center;
+  font-family: "Montserrat";
+  margin-bottom: 30px;
+}
+
+.game-title {
+  color: #fff;
+  font-size: 14px;
+  margin-top: 8px;
+  text-align: center;
+  font-weight: 600;
+  user-select: none;
+}
+
+.faq {
+  margin-top: 70px;
+  padding: 20px;
+  text-align: center;
+}
+
+.faq-item {
+  max-width: 600px;
+  margin: 20px auto;
+  background: #1f1f1f;
+  padding: 20px;
+  border-radius: 8px;
+  text-align: left;
+}
+
+footer {
+  background-color: #121212;
+  padding: 30px;
+  margin-top: 80px;
+  text-align: center;
+  color: #b3b3b3;
+}
+
+footer a {
+  color: #ffcc00;
+  margin: 0 10px;
+}
+
+footer a:hover {
+  text-decoration: underline;
+}

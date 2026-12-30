@@ -1,109 +1,145 @@
 <!DOCTYPE html>
-<html lang="pt-br">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="description" content="Tela principal do portal Petrobras" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Desenvolvimento Unido</title>
-    <link rel="stylesheet" href="/static/CSS/index.css" />
-  </head>
-  <body>
-    <header>
-      <div class="logo">
-        <img src="/static/imagens/Logo-removebg-preview.png" alt="Petrobras" />
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Desenvolvimento Unido</title>
+  <link rel="stylesheet" href="/static/CSS/index.css">
+   <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;700&display=swap"
+      rel="stylesheet"
+    />
+</head>
+<body>
+  <nav class="navbar">
+      <h2 style="font-size: 30px;">
+        Desenvolvimento
+            <span
+          style="
+            background: linear-gradient(90deg,rgb(127, 223, 1) 0%, rgb(11, 230, 3) 62%, rgb(5, 201, 21) 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+  font-size: 30px;
+  font-weight: bold;
+          "
+          >Unido</span
+        >
+      </h2>
+      <div class="menu">
+     <a href="/index">INÍCIO</a>
+          <a href="/canal">CANAL</a>
+          <a href="/inovacao">INOVAÇÃO</a>
+          <a href="/ideias">IDEIAS</a>
+         <a href="/logout">LOGOUT
+        </a>
       </div>
-      <nav>
-        <ul>
-          <li><a href="/index">Início</a></li>
-          <li><a href="/canal">Canal</a></li>
-          <li><a href="/inovacao">Inovação</a></li>
-          <li><a href="/ideias">ideias</a></li>
-          <li><a href="/logout">Logout</a></li>
-        </ul>
-      </nav>
-    </header>
+    </nav>
 
-  <!-- Carrossel -->
-  <section class="carousel">
+
     <div class="carousel-container">
-      <div class="carousel-slide">
-        <h2>Comunidade e Petrobras em Parceria!</h2>
-        <em>
-          Analisamos dados socioeconômicos e as
-           vulnerabilidades das comunidades para compreender 
-           suas necessidades mais profundas. Com essas informações, 
-           direcionamos ações estratégicas e iniciativas focadas em melhorar 
-           a qualidade de vida, promover a inclusão social e 
-          impulsionar o desenvolvimento sustentável de forma integrada e eficiente.
-        </em>
+      <div class="welcome-banner">
+        <div class="content-left">
+      <h1 style="font-size: 70px;
+        margin: 0;">
+       Comunidade e Petrobras em Parceria!
+        </h1>
+        </h1>
+        <p >Analisamos dados socioeconômicos e as vulnerabilidades das comunidades 
+          para compreender suas necessidades e direcionar ações estratégicas que promovam a qualidade de vida, a inclusão social e o desenvolvimento sustentável.</p>
       </div>
-      <div class="carousel-slide">
-        <h2>Uma Solução Para Todos</h2>
-        <em>
-          Este portal é uma iniciativa da Petrobras, com 
-          o objetivo de coletar e analisar dados socioeconômicos das comunidades, 
-          identificando suas necessidades e desafios. Com essas informações, buscamos desenvolver soluções práticas e sustentáveis, contribuindo para o 
-          bem-estar social e promovendo o desenvolvimento local de forma eficiente e responsável.
-        </em>
-      </div>
-      <div class="carousel-slide">
-        <h2>Juntos por um Futuro Melhor!</h2>
-        <em>
-          Este site foi criado como nossa principal ferramenta para ouvir, 
-          compreender e agir em conjunto com as comunidades. Através do compartilhamento 
-          de ideias, desafios e soluções, podemos trabalhar lado a lado para enfrentar os 
-          obstáculos e promover o progresso. Vamos construir, juntos, um futuro mais justo, 
-          sustentável e próspero para todos, com ações que impactem positivamente a vida de cada pessoa.
-        </em>
-      </div>
-    </div>
-    <div class="dots">
-      <span class="active"></span>
-      <span></span>
-      <span></span>
-    </div>
-  </section>
 
-  <section id="conteudo-principal">
-    <div class="container-wrapper">
-      <a href="/canal" class="container-link">
-        <div class="container">
-          <section id="canal">
-            <h2>Canal de Coleta de Dados</h2>
-            <p>
-              Este canal foi criado para coletar dados socioeconômicos dos usuários, com o objetivo de 
-              identificar as principais dificuldades e necessidades da comunidade. A partir dessas informações, 
-              poderemos desenvolver soluções eficazes e direcionadas, visando melhorar a qualidade de vida local
-              e promover um desenvolvimento mais sustentável e inclusivo para todos.
-            </p>
-          </section>
+      <div class="img-container">
+        <img class="banner-img" src="/static/imagens/Logo-removebg-preview.png" alt="" />
+      </div>
+        
+      </div>
+      <div class="welcome-banner">
+       <div class="content-left">
+      <h1 style="font-size: 70px;
+        margin: 0;">
+         Uma Solução Para Todos
+        </h1>
+        <p >Este portal é uma iniciativa da Petrobras que busca compreender as necessidades e os desafios das comunidades por meio da análise de dados 
+          socioeconômicos, desenvolvendo soluções sustentáveis que promovam o bem-estar social e o desenvolvimento local. </p>
+
+      </div>
+       <div class="img-container">
+        <img class="banner-img" src="/static/imagens/Logo-removebg-preview.png" alt="" />
+      </div>
+      </div>
+      <div class="welcome-banner">
+
+        <div class="content-left">
+  <h1 style="font-size: 70px;
+        margin: 0;">
+         Juntos por um Futuro Melhor!
+        </h1>
+        <p >Este portal é um espaço de diálogo e colaboração com as comunidades, permitindo 
+          compartilhar ideias, identificar desafios e construir soluções conjuntas para promover um futuro mais justo, sustentável e próspero para todos.</p>
+
+      </div>
+       <div class="img-container">
+        <img class="banner-img" src="/static/imagens/Logo-removebg-preview.png" alt="" />
+      </div>
+</div>
+    </div>
+    
+      </div>
+        
+    </div>
+
+
+ <section class="info" id="info">
+      
+      
+      <div class="info-container">
+        <div class="info-card">
+          <button
+            class="info-button"
+            onclick="window.location.href='canal.html'"
+          >
+            <img
+              class="info-img"
+              src="/static/imagens/canal_coleta.png"
+              width="130px"
+              height="130px"
+            />
+          </button>
         </div>
-      </a>
-    </div>
-  </section>
-  <div class="container-wrapper">
-    <a href="/inovacao" class="container-link">
-      <div class="container">
-      <section id="inovacao">
-        <h2>Inovação</h2>
-        <p>
-          A área de inovação é um espaço dedicado para que os usuários possam cadastrar
-          ideias e soluções que promovam o bem-estar social e econômico da comunidade.
-          Aqui, você pode contribuir diretamente para o desenvolvimento de projetos
-          transformadores.
-        </p>
-      </section>
-    </div>
-  </section><br><br>
-  <footer>
-    <p>&copy; 2024 Desenvolvimento Unido. Todos os direitos reservados.</p>
-  </footer>
+        <div class="info-card">
+          <button
+            class="info-button"
+            onclick="window.location.href='inovacao.html'"
+          >
+            <img
+              class="info-img"
+              src="/static/imagens/inovaca.png"
+              width="130px"
+              height="130px"
+            />
+          </button>
+        </div>
+        
+      </div>
+    </section>
 
-    <script>
+ 
+
+    
+
+        <footer>
+      <p>&copy; 2024 Desenvolvimento Unido. Todos os direitos reservados.</p>
+      <div>
+        <a href="#">Política de Privacidade</a> |
+        <a href="#">Termos de Uso</a> |
+        <a href="#">Contato</a>
+      </div>
+    </footer>
+     <script>
       let currentSlide = 0;
 
 function showSlide(index) {
-  const slides = document.querySelectorAll(".carousel-slide");
+  const slides = document.querySelectorAll(".welcome-banner");
   const dots = document.querySelectorAll(".dots span");
 
 
@@ -136,7 +172,7 @@ function prevSlide() {
 
 setInterval(() => {
   nextSlide();
-}, 5000);
+}, 6000);
 
 
 document.querySelectorAll(".dots span").forEach((dot, index) => {
@@ -146,5 +182,6 @@ document.querySelectorAll(".dots span").forEach((dot, index) => {
 });
 
     </script>
-  </body>
+
+</body>
 </html>

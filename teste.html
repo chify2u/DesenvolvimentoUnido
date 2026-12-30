@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Color Fusion</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <nav class="navbar">
+      <h2 style="font-size: 30px;">
+        Color
+            <span
+          style="
+            background: linear-gradient(90deg,rgba(167, 0, 250, 1) 0%, rgba(153, 0, 145, 1) 62%, rgba(83, 201, 237, 1) 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+  font-size: 30px;
+  font-weight: bold;
+          "
+          >Fusion</span
+        >
+      </h2>
+      <div class="menu">
+        <a href="#jogos">HOME</a>
+        <a href="#promocoes">PRODUTOS</a>
+         <a href="#jogos">TECNOLOGIA</a>
+        <a href="#faq">SOBRE NÓS</a>
+        <a href="#jogos">SUSTENTABILIDADE</a>
+        <a href="#promocoes">CONTATO</a>
+      </div>
+    </nav>
+
+    <div class="welcome-banner">
+
+      <div class="content-left">
+        <h1 style="font-size: 80px;
+        margin: 0;">
+          JEANS QUE
+          <br><span class="MUDAM"
+            >MUDAM!</span
+          >
+        </h1>
+        <p >Tecnologia, estilo e inovação que <br>reagem com você.</ br></p>
+        <button class="cta-button" onclick="openOverlay()">Compra Agora</button>
+      </div>
+
+      <div class="img-container">
+        <img class="banner-img" src="/static/imagens/Logo-removebg-preview.png" alt="" />
+      </div>
+      
+    </div>
+    <div class="information">
+      <h3 class="info-text">
+        Frete Gratis
+        <p class="info">Acima de R$299,90</p>
+      </h3>
+
+      <h3 class="info-text">
+        Compra Segura
+        <p class="info">Ambiente 100% seguro</p>
+      </h3>
+
+      <h4 class="info-text">
+        Troca Fácil
+        <p class="info">Até 7 dias para trocas</p>
+      </h4>
+      <h3 class="info-text">
+        Até 6x Sem Juros
+        <p class="info">No cartão de crédito</p>
+      </h3>
+      <h3 class="info-text">
+        Atendimento
+        <p class="info">Seg a Sex: 8h às 18h</p>
+      </h3>
+    </div>
+<h2 style="color: black;
+margin-left: 125.875px;">Nossos Produtos
+        <p style="margin: 0;
+  font-size: 15px;
+  font-weight: lighter  ;">Inovação que se veste. Escolha o seu.</p>
+      </h2>
+    <section class="jogos" id="jogos">
+      
+      
+      <div class="game-container">
+        <div class="game-card">
+          <button
+            class="game-button"
+            onclick="window.location.href='cadastro.html'"
+          >
+            <img
+              class="game-img"
+              src="/includes/blackjack.jpg"
+              width="130px"
+              height="130px"
+            />
+          </button>
+        </div>
+        <div class="game-card">
+          <button
+            class="game-button"
+            onclick="window.location.href='cadastro.html'"
+          >
+            <img
+              class="game-img"
+              src="/includes/blackjack.jpg"
+              width="130px"
+              height="130px"
+            />
+          </button>
+        </div>
+        <div class="game-card">
+          <button
+            class="game-button"
+            onclick="window.location.href='cadastro.html'"
+          >
+            <img
+              class="game-img"
+              src="/includes/blackjack.jpg"
+              width="130px"
+              height="130px"
+            />
+          </button>
+        </div>
+        
+      </div>
+    </section>
+
+    <section class="faq" id="faq">
+      <h2>Perguntas Frequentes</h2>
+      <div class="faq-item">
+        <h3>Como faço para me cadastrar?</h3>
+        <p>
+          Basta clicar em “Registrar”, preencher seus dados e começar a jogar!
+        </p>
+      </div>
+      <div class="faq-item">
+        <h3>É seguro jogar?</h3>
+        <p>
+          Sim, usamos criptografia de ponta e cumprimos todas as normas legais.
+        </p>
+      </div>
+    </section>
+
+    <footer>
+      <p>&copy; 2024 Desenvolvimento Unido. Todos os direitos reservados.</p>
+      <div>
+        <a href="#">Política de Privacidade</a> |
+        <a href="#">Termos de Uso</a> |
+        <a href="#">Contato</a>
+      </div>
+    </footer>
+
+    <script src="/assets/script.js"></script>
+  </body>
+</html>
